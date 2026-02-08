@@ -16,7 +16,7 @@ const Footer = () => {
             </div>
             
             <p className="text-blue-100 text-sm leading-relaxed">
-              Your trusted partner for career growth in India and internationally. Building careers with integrity, transparency, and excellence.
+              Gayatri International Consultancy Pvt. Ltd. connects skilled professionals with verified employers across India and overseas — with ethical hiring, transparent guidance, and end-to-end support.
             </p>
           </div>
 
@@ -57,11 +57,12 @@ const Footer = () => {
             <h3 className="font-semibold text-lg mb-4 text-orange-400">Our Services</h3>
             <ul className="space-y-2 text-sm text-blue-100">
               <li className="hover:text-white transition-colors cursor-default">Job Consulting (India)</li>
-              <li className="hover:text-white transition-colors cursor-default">International Jobs</li>
-              <li className="hover:text-white transition-colors cursor-default">Resume Shortlisting</li>
-              <li className="hover:text-white transition-colors cursor-default">Career Counseling</li>
-              <li className="hover:text-white transition-colors cursor-default">Employer Hiring</li>
-              <li className="hover:text-white transition-colors cursor-default">Overseas Assistance</li>
+              <li className="hover:text-white transition-colors cursor-default">Overseas Placement</li>
+              <li className="hover:text-white transition-colors cursor-default">Passport Application Assistance</li>
+              <li className="hover:text-white transition-colors cursor-default">Visa Processing Support</li>
+              <li className="hover:text-white transition-colors cursor-default">Immigration Assistance</li>
+              <li className="hover:text-white transition-colors cursor-default">Flight Ticket Assistance</li>
+              <li className="hover:text-white transition-colors cursor-default">Employer Hiring Solutions</li>
             </ul>
           </div>
 
@@ -85,7 +86,7 @@ const Footer = () => {
                 <div className="w-8 h-8 rounded-full bg-blue-800 flex items-center justify-center group-hover:bg-orange-600 transition-colors flex-shrink-0">
                   <MapPin className="w-4 h-4 text-white" />
                 </div>
-                <span className="text-blue-100 mt-1.5">India & International</span>
+                <span className="text-blue-100 mt-1.5">Gupta Mansion building profulla Nagar CHAMPASARI opp Bata Shoroom, Siliguri, West Bengal, India</span>
               </li>
             </ul>
             <div className="flex space-x-3 mt-6">

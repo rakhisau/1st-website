@@ -33,6 +33,8 @@ function App() {
                         <Route path="/manage-jobs" element={<ManageJobs />} />
                         <Route path="/apply/:jobId" element={<ApplyJob />} />
                         <Route path="/manage-applications" element={<ManageApplications />} />
+                        <Route path="/clients" element={<Clients />} />
+
 
                     </Routes>
                 </main>

@@ -2,8 +2,10 @@ import React from 'react';
 import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { CheckCircle, Briefcase, Globe, FileText, Users, Building2 } from 'lucide-react';
-import Logo from '@/components/Logo';
+import { CheckCircle, Briefcase, Globe, FileText } from 'lucide-react';
+
+
+
 
 const HomePage = () => {
   const trustHighlights = [
@@ -36,12 +38,12 @@ const HomePage = () => {
   ];
 
   const industries = [
-    'Information Technology',
-    'Healthcare',
-    'Manufacturing',
-    'Finance & Banking',
-    'Hospitality',
-    'Engineering',
+    'Food Supply & Distribution',
+    'Facilities Management',
+    'Security Services',
+    'Staffing & Outsourcing',
+    'Hospitality (Hotels & Cafés)',
+    'QSR & Restaurant Chains',
   ];
 
   return (
@@ -277,6 +279,14 @@ const HomePage = () => {
                 {industry}
               </motion.div>
             ))}
+          </div>
+          <div className="text-center mt-10">
+             <Link
+                to="/clients"
+                className="inline-block px-8 py-3 bg-white text-orange-600 border-2 border-orange-600 font-semibold rounded-lg hover:bg-orange-600 hover:text-white transition-all duration-300"
+             >
+              View Our Clients
+            </Link>
           </div>
         </div>
       </section>

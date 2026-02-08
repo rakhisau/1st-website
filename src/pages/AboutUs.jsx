@@ -9,27 +9,27 @@ const AboutUs = () => {
     {
       icon: Shield,
       title: 'Trust & Transparency',
-      description: 'We build relationships based on honesty and clear communication at every step.',
+      description: 'Clear communication, honest guidance, and no hidden promises.',
     },
     {
       icon: Award,
       title: 'Professional Ethics',
-      description: 'Maintaining the highest standards of integrity in all our recruitment practices.',
+      description: 'We follow ethical recruitment practices and support candidates with the right information.',
     },
     {
       icon: Heart,
       title: 'Candidate-First Approach',
-      description: 'Your career goals and aspirations are at the heart of everything we do.',
+      description: 'We focus on your career goals, strengths, and best-fit opportunities.',
     },
     {
       icon: TrendingUp,
       title: 'Long-Term Growth',
-      description: 'We focus on sustainable career development, not just quick placements.',
+      description: 'We help you build a career path — not just a quick placement.',
     },
     {
       icon: Users,
       title: 'Quality Over Quantity',
-      description: 'We prioritize finding the perfect match rather than rushing placements.',
+      description: 'We prioritise genuine opportunities and the right match over rushed hiring.',
     },
   ];
 
@@ -63,9 +63,9 @@ const AboutUs = () => {
 
               <h1 className="text-4xl sm:text-5xl font-bold mb-6">About CI - Grow with Trust</h1>
               <p className="text-xl text-blue-100 leading-relaxed font-light">
-                We are a leading job consulting firm dedicated to bridging the gap between exceptional talent
-                and outstanding opportunities. With a commitment to ethical practices and personalized service,
-                we help professionals and organizations achieve their goals.
+                We are a trusted job consulting and recruitment partner focused on connecting talented
+                candidates with verified employers across India and overseas. From career counselling to
+                overseas placement and visa support, our goal is simple — help people find the right opportunity and help companies hire the right talent.
               </p>
             </motion.div>
           </div>
@@ -84,9 +84,10 @@ const AboutUs = () => {
                   <div className="absolute -right-10 -bottom-10 w-40 h-40 bg-white opacity-10 rounded-full group-hover:scale-150 transition-transform duration-700"></div>
                   <h2 className="text-3xl font-bold mb-4 relative z-10">Our Mission</h2>
                   <p className="text-lg leading-relaxed relative z-10">
-                    To bridge the gap between talent and opportunity through ethical, transparent, and
-                    result-driven recruitment solutions that create lasting value for both candidates and
-                    employers.
+                    To bridge the gap between talent and opportunity through ethical, transparent, 
+                    and result-driven recruitment solutions — delivering genuine jobs, reliable hiring, 
+                    and long-term value for both candidates and employers.
+                    
                   </p>
                 </div>
               </motion.div>
@@ -100,8 +101,9 @@ const AboutUs = () => {
                    <div className="absolute -right-10 -bottom-10 w-40 h-40 bg-white opacity-10 rounded-full group-hover:scale-150 transition-transform duration-700"></div>
                   <h2 className="text-3xl font-bold mb-4 relative z-10">Our Vision</h2>
                   <p className="text-lg leading-relaxed relative z-10">
-                    To become a trusted global job consulting partner known for integrity, growth, and
-                    long-term career success, setting new standards in recruitment excellence.
+                    To become a globally trusted job consulting partner known for verified opportunities, 
+                    strong employer relationships, and consistent career success — setting new standards in 
+                    recruitment and overseas placement support.
                   </p>
                 </div>
               </motion.div>
@@ -162,30 +164,27 @@ const AboutUs = () => {
               <h2 className="text-3xl sm:text-4xl font-bold mb-10 text-center">Why Choose Us?</h2>
               <div className="space-y-6">
                 <div className="bg-blue-800/50 backdrop-blur-sm border border-blue-700 p-8 rounded-xl hover:bg-blue-800 transition-colors">
-                  <h3 className="text-xl font-bold mb-2 text-orange-400">Personalized Service</h3>
+                  <h3 className="text-xl font-bold mb-2 text-orange-400">Personalized Support</h3>
                   <p className="text-blue-100">
-                    We treat every candidate and employer as a unique partnership, tailoring our approach to
-                    your specific needs and goals.
+                    Guidance for job selection, interview preparation, documentation, and next steps.
                   </p>
                 </div>
                 <div className="bg-blue-800/50 backdrop-blur-sm border border-blue-700 p-8 rounded-xl hover:bg-blue-800 transition-colors">
                   <h3 className="text-xl font-bold mb-2 text-orange-400">Verified Opportunities</h3>
                   <p className="text-blue-100">
-                    All employers and job opportunities are thoroughly vetted to ensure legitimacy and quality.
+                    Employers and positions are screened to ensure legitimacy and quality.
                   </p>
                 </div>
                 <div className="bg-blue-800/50 backdrop-blur-sm border border-blue-700 p-8 rounded-xl hover:bg-blue-800 transition-colors">
-                  <h3 className="text-xl font-bold mb-2 text-orange-400">Global Network</h3>
+                  <h3 className="text-xl font-bold mb-2 text-orange-400">India + Overseas Network</h3>
                   <p className="text-blue-100">
-                    Access opportunities across India and international markets with our extensive employer
-                    network.
+                    Access hiring across hospitality, facilities, food supply, services, and more.
                   </p>
                 </div>
                 <div className="bg-blue-800/50 backdrop-blur-sm border border-blue-700 p-8 rounded-xl hover:bg-blue-800 transition-colors">
-                  <h3 className="text-xl font-bold mb-2 text-orange-400">Expert Guidance</h3>
+                  <h3 className="text-xl font-bold mb-2 text-orange-400">End-to-End Process Support</h3>
                   <p className="text-blue-100">
-                    Our experienced consultants provide career counseling and support throughout your job
-                    search journey.
+                    From job consulting to overseas placement and visa processing — everything in one place.
                   </p>
                 </div>
               </div>
